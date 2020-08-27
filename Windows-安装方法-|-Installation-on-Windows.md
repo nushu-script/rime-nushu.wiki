@@ -5,9 +5,15 @@
 **第二步：安装女书输入方案<br/>Step 2: Install the Nushu input schema**
 
 - 用 <kbd>Win</kbd> + <kbd>space</kbd> 切换到小狼毫輸入法<br/>Click <kbd>Win</kbd> + <kbd>space</kbd> to switch to Weasel IME
-- 右击「中」字，选择「输入法设定」<br/>Right click on the 中 symbol, and click 輸入法設定 (the first option)<br/>![](https://camo.githubusercontent.com/b700793e415e8f08d4c30147dd394cf72ce38e5f/68747470733a2f2f692e696d6775722e636f6d2f5858484d5343432e706e67)
+- 右击「中」字，选择「輸入法設定」<br/>Right click on the 中 symbol, and click 輸入法設定 (the first option)<br/>![](https://camo.githubusercontent.com/b700793e415e8f08d4c30147dd394cf72ce38e5f/68747470733a2f2f692e696d6775722e636f6d2f5858484d5343432e706e67)
 - 点击「獲取更多輸入方案」<br/>Click 獲取更多輸入方案<br/>![](https://camo.githubusercontent.com/d12fa6d13b7c2dd3236e64d226ded20bad4c447c/68747470733a2f2f692e696d6775722e636f6d2f657578684543562e706e67)
 - 在弹出的命令窗口中輸入 `nushu-script/rime-nushu`，然后按 <kbd>Enter</kbd><br/>Enter `nushu-script/rime-nushu` in the console popup window. Then press <kbd>Enter</kbd>
+
+由于小狼毫輸入法的 bug，需要额外做如下配置：
+
+- 右击「中」字，选择「用户文件夾」<br/>Right click on the 中 symbol, and click 用户文件夾 (the fourth option)<br/>![](https://camo.githubusercontent.com/b700793e415e8f08d4c30147dd394cf72ce38e5f/68747470733a2f2f692e696d6775722e636f6d2f5858484d5343432e706e67)
+- 找到 `luna_pinyin_nushu.schema.yaml`，在文件末尾加入如下內容：<br/>Find `luna_pinyin_nushu.schema.yaml`, and add the following content to the end of the file:<br/><pre><code>style:
+&nbsp;&nbsp;font_face: Unicode Nushu</code></pre><br/>![](https://i.imgur.com/toBi2ez.png)<br/>其中 `font_face` 后面填写你电脑上有的女书字体，例如 [Unicode Nushu](https://github.com/nushu-script/font-unicode-nushu)<br/>In which `font_face` is the Nushu font available on your computer, for example, [Unicode Nushu](https://github.com/nushu-script/font-unicode-nushu)
 
 **第三步：启用女书输入方案<br/>Step 3: Enable the Nushu input schema**
 
