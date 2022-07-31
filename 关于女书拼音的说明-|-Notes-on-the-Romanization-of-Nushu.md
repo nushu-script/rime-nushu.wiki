@@ -15,12 +15,12 @@
 | pʰ   | ph   | p    |      | s    | s    | s    |
 | m    | m    | m    |      | tɕ   | tc   | j    |
 | f    | f    | f    |      | tɕʰ  | tch  | q    |
-| v    | v    | v    |      | ȵ    | nj   | nj   |
-| t    | t    | d    |      | k    | k    | g    |
-| tʰ   | th   | t    |      | kʰ   | kh   | k    |
-| n    | n    | n    |      | ŋ    | ng   | ng   |
-| l    | l    | l    |      | h    | h    | h    |
-| ts   | ts   | z    |      |      |      |      |
+| v    | v    | v    |      | ɕ    | c    | x    |
+| t    | t    | d    |      | ȵ    | nj   | nj   |
+| tʰ   | th   | t    |      | k    | k    | g    |
+| n    | n    | n    |      | kʰ   | kh   | k    |
+| l    | l    | l    |      | ŋ    | ng   | ng   |
+| ts   | ts   | z    |      | h    | h    | h    |
 
 女书输入法的声母表记方法类似汉语拼音（普通话）。
 
