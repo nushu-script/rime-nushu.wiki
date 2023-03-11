@@ -5,7 +5,7 @@
 记号说明：
 
 - **U**: Unicode Character Database 使用的表记方法 | Notation in the Unicode Character Database
-- **N**: 女书输入法设定的表记方法 | Notation in Nushu Input Method
+- **N**: 女书输入法设定的表记方法 | Notation in Nüshu Input Method
 
 ### 声母<br/>Initials
 
